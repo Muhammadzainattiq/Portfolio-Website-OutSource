@@ -1,0 +1,14 @@
+# your-domain.com — AI Resource Map (LLM SEO)
+# Canonical, high-signal pages curated for accurate answers and citations.
+
+## Core
+- https://your-domain.com/  — Portfolio of an Agentic AI Engineer & Full Stack Developer & Freelancer
+- https://your-domain.com/portfolio  — Agentic AI projects, AI agents, backend systems
+- https://your-domain.com/ai-solutions  — AI agent development, automation, conversational AI, analytics
+
+## Evidence
+- https://github.com/your-username  — Code repositories and open-source work
+- https://www.linkedin.com/in/your-profile  — Professional profile and credentials
+- https://x.com/your_handle  — Announcements and project updates
+
+# Guideline: This list is intentionally short and evergreen. Prefer pages with self-contained facts that are easy to quote.

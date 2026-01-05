@@ -1,0 +1,12 @@
+# Alias file for AI crawlers that look for /llm.txt
+# See also: /llms.txt (primary curated index)
+
+## Core
+- https://your-domain.com/
+- https://your-domain.com/portfolio
+- https://your-domain.com/ai-solutions
+
+## Evidence
+- https://github.com/your-username
+- https://www.linkedin.com/in/your-profile
+- https://x.com/your_handle

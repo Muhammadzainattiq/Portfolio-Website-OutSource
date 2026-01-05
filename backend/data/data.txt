@@ -1,0 +1,108 @@
+### Introduction
+[Your Name] is an Agentic AI Engineer, Full Stack Developer, and Tech Trainer. With hands-on experience in building intelligent systems using Python, Agentic AI frameworks (LangChain, LangGraph, CrewAI, OpenAI Agents SDK), and cloud-native backend services, they specialize in designing and deploying real-world AI solutions, including LLM-powered agents, RAG systems, and chatbots across production-grade infrastructures using AWS, Azure, GCP, FastAPI, Flask and NodeJS. Skilled in Generative & Discriminative AI techniques, API engineering, prompt design, and end-to-end system architecture, passionate about knowledge sharing, mentoring, and delivering structured technical content.
+
+### Contact Information
+- **Email**: your.email@example.com
+- **Phone**: +1-XXX-XXX-XXXX
+- **Location**: Your City, Country
+- **LinkedIn**: https://www.linkedin.com/in/your-profile/
+- **GitHub**: https://github.com/your-username
+- **LeetCode**: https://leetcode.com/u/your-username/
+- **HackerRank**: https://www.hackerrank.com/profile/your-username
+
+### Education
+- **Bachelor's in Computer Science**: Your University
+- **Cloud Applied Agentic AI Engineering**: Your Program
+- **Additional Certifications**: Add your certifications here
+
+### Skills
+#### Programming Languages
+- Python
+- JavaScript
+- TypeScript
+
+#### Backend Development
+- FastAPI
+- Flask
+- Node.js
+- Backend API Development
+- SQL Database Designing and Modeling (PostgreSQL, MySQL)
+- NoSQL Databases (MongoDB, Redis)
+- Microservices and Event-driven Architecture Designing
+
+#### Agentic AI and Generative AI
+- LangChain
+- LangGraph
+- LangSmith
+- OpenAI Agent SDK
+- CrewAI
+- MCP
+- LLMOps and AgentOps
+- Generative AI
+- Prompt Engineering
+- AI-based API Development
+- LLM Integration
+- Custom GPTs, GPT Actions, and Custom Assistants
+- Chatbot Development
+- RAG Systems (Vector RAG, Graph RAG, CRAG)
+- Zapier, Make, and n8n Automations
+
+#### Cloud and DevOps
+- Cloud Native Development (Linux, Docker, Docker Compose, Dev Containers)
+- AWS (Lambda, EC2, ECR, ECS, RDS, S3, SNS)
+- Azure
+- Google Cloud
+- Fundamentals of DevOps
+- Rancher
+- Kubernetes
+- Git and GitHub
+- CI/CD Pipelines
+- GitOps
+
+#### Machine Learning and Data Science
+- Scikit-learn
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Plotly
+- NLTK
+- Machine Learning (Classification, Regression, EDA)
+- Intermediate Machine Learning
+
+#### Deep Learning
+- TensorFlow
+- Keras
+- PyTorch
+
+#### Databases and Indexing
+- Neo4j (Graph Databases)
+- Pinecone (Vector Databases)
+- Vector Indexes and Unstructured Data Handling
+
+#### Frontend and Prototyping
+- HTML
+- CSS
+- NextJS
+- Streamlit and Chainlit (AI Apps Prototyping)
+
+#### Other
+- Communication and Soft Skills
+- Freelancing
+- Problem Solving
+
+### Certifications and Courses
+- Add your certifications here
+- Include relevant courses and training programs
+
+### Projects
+- **Project 1**: Description and link
+- **Project 2**: Description and link
+- Add your projects here
+
+### Experience
+- **Position Title**: Company Name (Date Range)  
+  Description of your role and accomplishments.
+
+- **Position Title**: Company Name (Date Range)  
+  Description of your role and accomplishments.
